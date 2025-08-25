@@ -1,0 +1,9 @@
+Bu metin, bir şirketin varlıklarını belirten bir tablo içeriyor. Tablo, şirketin aktif (varlıklar) ve duran (varlıklar) kategorilerini ayrıntılı olarak listelemektedir. Aktif varlıklar, şirketin aktif olarak görülen varlıklarını, duran varlıklar ise şirketin durumunu yansıtan varlıklarını içermektedir.
+
+Tablonun başlığı "FİRMA" ve "SEKTÖR / BİŞT" ve "SEKTÖR / NACE" ile başlar. Bu başlıklar, şirketin türü, sektörü ve NACE (Nordic Area Classification of Economic Activities) kodu ile ilgili bilgileri içeriyor olabilir.
+
+Aktif varlıklar kategorisi, şirketin aktif olarak görülen varlıklarını listeler. Bu varlıklar, şirketin finansal durumunu ve operasyonel performansını yansıtmaktadır. Örneğin, "Hazır Değerler", "Finansal Yatırımlar", "Ticari Alacaklar", "Türev Araçlar", "Diğer Alacaklar", "Stoklar", "Inşaat Sözleşmesi Varlıkları", "Peşin Ödenmiş Giderler" ve "Diğer Dönem Varlıkları" gibi başlıklar mevcuttur.
+
+Duran varlıklar kategorisi, şirketin durumunu yansıtan varlıklarını listeler. Bu varlıklar, şirketin finansal durumunu ve operasyonel performansını yansıtmaktadır. Örneğin, "Uzun Vadeli Ticari Alacaklar", "Diğer Alacaklar", "Finansal Yatırımlar (İştirakler...)", "Özkanın Yöntemiyle Değerlendirilen Yatırımlar", "Yatırım Amaçlı Gayrimenkuller", "Maddi Duran Varlıklar", "Maddi Olmayan Duran Varlıklar", "Peşin Ödenmiş Giderler", "Ertelemesi Vergi Varlıkları" ve "Diğer Duran Varlıklar" gibi başlıklar mevcuttur.
+
+Tablodaki "DURAN VARILIKLER TOPLAMI" ve "AKTİF VARILIKLER TOPLAMI" baş
